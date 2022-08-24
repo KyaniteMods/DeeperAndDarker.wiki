@@ -48,5 +48,6 @@ Below is a list of blocks that can be crafted or found generating in [The Others
 - [Sculk Stone Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Slab)
 - [Sculk Stone Stairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Stairs)
 - [Sculk Stone Wall](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Wall)
+- [Sculk Vines](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Vines)
 - [Stripped Echo Log](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Stripped-Echo-Log)
 - [Stripped Echo Wood](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Stripped-Echo-Wood)
