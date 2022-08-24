@@ -2,6 +2,8 @@
 
 # Accessing
 To access The Otherside, the [player](https://minecraft.fandom.com/wiki/Player) must locate an [Ancient City](https://minecraft.fandom.com/wiki/Ancient_City?so=search) and ignite the [Center Portal](https://minecraft.fandom.com/wiki/Ancient_City?so=search#Center) with a [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep).  It is worth noting that all vines must be cleared from the inner frame of the portal in order to ignite.
+![image](https://user-images.githubusercontent.com/67495659/186485287-e98929f6-4192-488c-a327-b70680dffc35.png)
+
 
 # Traits
 [Bedrock](https://minecraft.fandom.com/wiki/Bedrock) comprises the top and bottom 4 [layers](https://minecraft.fandom.com/wiki/Layer) in a rough pattern similarly to [The Nether](https://minecraft.fandom.com/wiki/The_Nether?so=search#Traits).
