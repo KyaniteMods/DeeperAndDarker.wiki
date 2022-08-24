@@ -1,1 +1,1 @@
-# [Discord](https://discord.gg/GDNRd5yvxa) [Twitter](https://twitter.com/kyanitemods) [Youtube](https://www.youtube.com/channel/UCGJf3CI4DRLoJIAg8FegE0A) [Curseforge](https://www.curseforge.com/minecraft/mc-mods/deeperdarker) [Modrinth](https://modrinth.com/mod/deeperdarker)
+### [Discord](https://discord.gg/GDNRd5yvxa) [Twitter](https://twitter.com/kyanitemods) [Youtube](https://www.youtube.com/channel/UCGJf3CI4DRLoJIAg8FegE0A) [Curseforge](https://www.curseforge.com/minecraft/mc-mods/deeperdarker) [Modrinth](https://modrinth.com/mod/deeperdarker)
