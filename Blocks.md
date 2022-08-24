@@ -1,52 +1,52 @@
 Below is a list of blocks that can be crafted or found generating in [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside) and Ancient Cities.
 
 ### A
-- Ancient Vase
+- [Ancient Vase](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase)
 ### C
-- Cobbled Sculk Stone
-- Cobbled Sculk Stone Slab
-- Cobbled Sculk Stone Stairs
-- Cobbled Sculk Stone Wall
+- [Cobbled Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone)
+- [Cobbled Sculk Stone Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone-Slab)
+- [Cobbled Sculk Stone Strairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone-Stairs)
+- [Cobbled Sculk Stone Wall](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone-Wall)
 ### E
-- Echo Button
-- Echo Door
-- Echo Fence Gate
-- Echo Fence
-- Echo Leaves
-- Echo Log
-- Echo Planks
-- Echo Pressure Plate
-- Echo Sign
-- Echo Slab
-- Echo Soil
-- Echo Stairs
-- Echo Trapdoor
-- Echo Wood
+- [Echo Button](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Button)
+- [Echo Door](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Door)
+- [Echo Fence Gate](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Fence-Gate)
+- [Echo Fence](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Fence)
+- [Echo Leaves](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Leaves)
+- [Echo Log](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Log)
+- [Echo Planks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Planks)
+- [Echo Pressure Plate](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Pressure-Plate)
+- [Echo Sign](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Sign)
+- [Echo Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Slab)
+- [Echo Soil](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Soil)
+- [Echo Stairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Sand)
+- [Echo Trapdoor](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Trapdoor)
+- [Echo Wood](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Wood)
 ### I
-- Infested Sculk
+- [Infested Sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Infested-Sculk)
 ### P
-- Polished Sculk Stone
-- Polished Sculk Stone Slab
-- Polished Sculk Stone Stairs
-- Polished Sculk Stone Wall
+- [Polished Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Polished-Sculk-Stone)
+- [Polished Sculk Stone Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Polished-Sculk-Stone-Slab)
+- [Polished Sculk Stone Stairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Polished-Sculk-Stone-Stairs)
+- [Polished Sculk Stone Wall](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Polished-Sculk-Stone-Wall)
 ### S
-- Sculk Gleam
-- Sculk Jaw
-- Sculk Stone
-- Sculk Stone Brick Slab
-- Sculk Stone Brick Stairs
-- Sculk Stone Brick Wall
-- Sculk Stone Bricks
-- Sculk Stone Coal Ore
-- Sculk Stone Copper Ore
-- Sculk Stone Diamond Ore
-- Sculk Stone Emerald Ore
-- Sculk Stone Gold Ore
-- Sculk Stone Iron Ore
-- Sculk Stone Sculk Stone Lapis Ore
-- Sculk Stone Redstone Ore
-- Sculk Stone Slab
-- Sculk Stone Stairs
-- Sculk Stone Wall
-- Stripped Echo Log
-- Stripped Echo Wood
+- [Sculk Gleam](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Gleam)
+- [Sculk Jaw](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Jaw)
+- [Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone)
+- [Sculk Stone Brick Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Brick-Slab)
+- [Sculk Stone Brick Stairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Brick-Stairs)
+- [Sculk Stone Brick Wall](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Wall)
+- [Sculk Stone Bricks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Bricks)
+- [Sculk Stone Coal Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Coal-Ore)
+- [Sculk Stone Copper Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Copper-Ore)
+- [Sculk Stone Diamond Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Diamond-Ore)
+- [Sculk Stone Emerald Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Emerald-Ore)
+- [Sculk Stone Gold Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Gold-Ore)
+- [Sculk Stone Iron Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Iron-Ore)
+- [Sculk Stone Sculk Stone Lapis Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Lapis-Ore)
+- [Sculk Stone Redstone Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Redstone-Ore)
+- [Sculk Stone Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Slab)
+- [Sculk Stone Stairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Stairs)
+- [Sculk Stone Wall](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Wall)
+- [Stripped Echo Log](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Stripped-Echo-Log)
+- [Stripped Echo Wood](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Stripped-Echo-Wood)
