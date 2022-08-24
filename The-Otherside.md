@@ -69,10 +69,6 @@ List of mobs that can spawn in The Otherside.
 - [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
 - [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
 
-# Advancements
-
-Wip
-
 
 
 
