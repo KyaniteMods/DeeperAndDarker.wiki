@@ -31,4 +31,50 @@ The second biome is the **Echoing Forrest**, this biome often generates in layer
 
 ![image](https://user-images.githubusercontent.com/67495659/186501670-39f45975-dd33-4451-aa00-c226e2d77b32.png)
 
+## Generated Structures
+
+The Otherside only has 1 structure currently, but there will be more in the future.
+
+Said structure is the Ancient Temple, which generates in both the Otherside Deeplands and the Echoing Forrest.  The Ancient Temple consists of various [Deepslate](https://minecraft.fandom.com/wiki/Deepslate?so=search) and [Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone) blocks.  The temple has 3 levels, and entrance level, top level, and bottom level.  Each level generates with [Ancient Vases](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase) and [Chests](https://minecraft.fandom.com/wiki/Chest?so=search) full of [Enchanted Books](https://minecraft.fandom.com/wiki/Enchanted_Book?so=search), Diamond Gear, [Echo Shards](https://minecraft.fandom.com/wiki/Echo_Shard?so=search), and more great loot.  The bottom level of the Ancient Temple is littered with [Sculk Stone Diamond Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Diamond-Ore) and other goodies.  There are 2 cells on either side of the room, inside these cells there are [Skeleton Skulls](https://minecraft.fandom.com/wiki/Head).  In 1 of the cells there is a chest that contains [Cobwebs](https://minecraft.fandom.com/wiki/Cobweb) and an extremely rare [Sculk Transmitter](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Transmitter).
+ 
+*Picture of Ancient Temple*
+![image](https://user-images.githubusercontent.com/67495659/186504704-e56fe4cd-0914-42fe-b250-81f691146e4f.png)
+*Entrance floor of Ancient Temple*
+![image](https://user-images.githubusercontent.com/67495659/186505641-7e36b9d1-cdae-4185-9faa-478cf8b225c9.png)
+*Bottom floor of Ancient Temple*
+![image](https://user-images.githubusercontent.com/67495659/186505609-f7f1c1ce-3755-4559-bc22-07172d516094.png)
+
+## Terrain Features
+
+The Otherside has a few notable terrain features to spice up the dimension.
+
+Bone block fossils generate exclusively in the Otherside Deeplands, similar to those of [The Nether](https://minecraft.fandom.com/wiki/The_Nether) and [Overworld](https://minecraft.fandom.com/wiki/Overworld).
+
+![image](https://user-images.githubusercontent.com/67495659/186520464-19acd953-f88a-44af-94fa-7ffa31977191.png)
+
+Huge [Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone) pillars that stretch up from the cave floor, giving a sense of scale as you traverse The Otherside.
+
+![image](https://user-images.githubusercontent.com/67495659/186521994-8f39dc2e-8de3-4812-a636-d6b46d791561.png)
+
+Clusters of [Sculk Gleam](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Gleam) similar the The Nether's "Glowstone Blobs" line the cave roof and provide a natural light source.
+![image](https://user-images.githubusercontent.com/67495659/186525184-c66b8524-e6b3-4c7f-b8c8-4959cda1dbe6.png)
+
+# Mobs
+
+List of mobs that can spawn in The Otherside.
+- [Warden](https://minecraft.fandom.com/wiki/Warden)
+- [Phantom](https://minecraft.fandom.com/wiki/Phantom)
+- [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
+- [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leech)
+- [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
+- [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
+
+# Advancements
+
+Wip
+
+
+
+
+
 
