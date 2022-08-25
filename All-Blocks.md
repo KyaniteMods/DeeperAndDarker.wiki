@@ -1,4 +1,4 @@
-Below is a list of blocks that can be crafted or found generating in [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside) and Ancient Cities.
+Below is a list of all blocks that can be crafted or found generating in [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside) and Ancient Cities.
 
 ### A
 - [Ancient Vase](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase)
