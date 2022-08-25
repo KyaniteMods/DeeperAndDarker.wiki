@@ -1,4 +1,4 @@
-Below is a list of all blocks added in **Deeper and Darker**
+Below is a list of all blocks added in **Deeper And Darker**
 
 ### A
 - [Ancient Vase](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase)
