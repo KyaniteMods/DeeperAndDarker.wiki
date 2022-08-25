@@ -10,6 +10,8 @@
 - [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
 
 ### Blocks
+- [See All Blocks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Blocks)
+
 - [Sculk Stone Blocks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks)
 - [Echo Blocks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Blocks)
 - [Ancient Vase](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase)
