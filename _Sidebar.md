@@ -2,6 +2,13 @@
 - [Home](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Home)
 - [Starting Guide](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Starting-Guide)
 - [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside)
+
+### Mobs
+- [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leach)
+- [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
+- [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
+- [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
+
 ### Blocks
 - [Ancient Vase](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase)
 - [Cobbled Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone)
