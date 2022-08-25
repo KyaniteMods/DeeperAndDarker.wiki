@@ -4,6 +4,8 @@
 - [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside)
 
 ### Mobs
+[See All Mobs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Mobs)
+
 - [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leach)
 - [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
 - [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
