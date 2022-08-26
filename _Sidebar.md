@@ -26,6 +26,6 @@
 - [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
 
 ### Enchantments
-[See All Enchantments](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Enchantments)
+[See All Enchantments](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Enchantments)
 
 - [Sculk Smite](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Smite)
