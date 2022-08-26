@@ -3,14 +3,6 @@
 - [Starting Guide](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Starting-Guide)
 - [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside)
 
-### Mobs
-[See All Mobs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Mobs)
-
-- [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leach)
-- [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
-- [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
-- [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
-
 ### Blocks
 [See All Blocks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Blocks)
 
@@ -24,6 +16,14 @@
 
 ### Items
 [See All Items](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Items)
+
+### Mobs
+[See All Mobs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Mobs)
+
+- [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leach)
+- [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
+- [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
+- [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
 
 ### Enchantments
 [See All Enchantments](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Enchantments)
