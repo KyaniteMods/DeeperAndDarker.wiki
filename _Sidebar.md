@@ -26,4 +26,6 @@
 [See All Items](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Items)
 
 ### Enchantments
+[See All Enchantments](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Enchantments)
 
+- [Sculk Smite](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Smite)
