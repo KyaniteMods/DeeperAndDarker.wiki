@@ -21,3 +21,9 @@
 - [Sculk Jaw](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Jaw)
 - [Sculk Gleam](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Gleam)
 - [Sculk Vines and Sculk Tendrils](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Vines-and-Sculk-Tendrils)
+
+### Items
+[See All Items](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Items)
+
+### Enchantments
+
