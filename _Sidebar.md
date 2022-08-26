@@ -20,4 +20,4 @@
 - [Infested Sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Infested-Sculk)
 - [Sculk Jaw](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Jaw)
 - [Sculk Gleam](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Gleam)
-- [Sculk Vines](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Vines)
+- [Sculk Vines and Sculk Tendrils](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Vines)
