@@ -5,7 +5,7 @@ Below is a list of all blocks added in **Deeper And Darker**
 ### C
 - [Cobbled Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks)
 - [Cobbled Sculk Stone Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks)
-- [Cobbled Sculk Stone Strairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks)
+- [Cobbled Sculk Stone Stairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks)
 - [Cobbled Sculk Stone Wall](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks)
 ### E
 - [Echo Button](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Blocks)
