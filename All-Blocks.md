@@ -1,11 +1,11 @@
-Below is a list of all blocks that can be crafted or found generating in [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside) and Ancient Cities.
+Below is a list of all blocks added in Deeper and Darker. 
 
 ### A
 - [Ancient Vase](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase)
 ### C
 - [Cobbled Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone)
 - [Cobbled Sculk Stone Slab](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone-Slab)
-- [Cobbled Sculk Stone Strairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone-Stairs)
+- [Cobbled Sculk Stone Stairs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone-Stairs)
 - [Cobbled Sculk Stone Wall](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Cobbled-Sculk-Stone-Wall)
 ### E
 - [Echo Button](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Button)
