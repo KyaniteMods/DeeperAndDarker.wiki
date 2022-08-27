@@ -1,7 +1,7 @@
 **The Otherside** is a new [dimension](https://minecraft.fandom.com/wiki/Dimension) below the bedrock, with a huge cavernous landscape that's full of deadly mobs and hidden dangers.
 
 # Accessing
-To access The Otherside, the [player](https://minecraft.fandom.com/wiki/Player) must locate an [Ancient City](https://minecraft.fandom.com/wiki/Ancient_City?so=search) and ignite the [Center Portal](https://minecraft.fandom.com/wiki/Ancient_City?so=search#Center) with a [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep).  It is worth noting that all vines must be cleared from the inner frame of the portal in order to ignite.
+To access The Otherside, the [player](https://minecraft.fandom.com/wiki/Player) must locate an [Ancient City](https://minecraft.fandom.com/wiki/Ancient_City?so=search) and ignite the [Otherside Portal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Otherside-Portal) in the center with a [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep).  It is worth noting that all [Sculk Veins](https://minecraft.fandom.com/wiki/Sculk_Vein) must be cleared from the inner frame of the portal in order to ignite.
 
 ![image](https://user-images.githubusercontent.com/67495659/186485287-e98929f6-4192-488c-a327-b70680dffc35.png)
 
@@ -68,6 +68,12 @@ List of mobs that can spawn in The Otherside.
 - [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leech)
 - [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
 - [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
+
+# Ores
+
+[Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks) variants of all [Overworld](https://minecraft.fandom.com/wiki/Overworld) ores generate in The Otherside.  These ores drop 2x the resources and [EXP](https://minecraft.fandom.com/wiki/Experience) as they do in the overworld.
+
+![image](https://user-images.githubusercontent.com/67495659/187017233-25dc1c19-4920-48b9-948f-37d7047a841a.png)
 
 
 
