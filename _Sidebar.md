@@ -19,7 +19,7 @@
 
 - [Tools/Weapons](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Tools-and-Weapons)
 - [Spawn Eggs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Spawn-Eggs)
-- [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heard-of-The-Deep)
+- [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep)
 - [Reinforced Echo Shard](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Reinforced-Echo-Shard)
 - [Warden Carapace](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Carapace)
 - [Soul Dust](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Dust)
