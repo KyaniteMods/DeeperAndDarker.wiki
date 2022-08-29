@@ -1,4 +1,4 @@
-Below is a list of all mobs/entities added in **Deeper And Darker**
+All mobs/entities added in Deeper And Darker
 
 - [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leach)
 - [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
