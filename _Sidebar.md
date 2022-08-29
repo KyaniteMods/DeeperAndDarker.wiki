@@ -18,6 +18,7 @@
 [See All Items](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Items)
 
 - [Tools/Weapons](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Tools-and-Weapons)
+- [Armor](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Armor)
 - [Spawn Eggs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Spawn-Eggs)
 - [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep)
 - [Reinforced Echo Shard](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Reinforced-Echo-Shard)
