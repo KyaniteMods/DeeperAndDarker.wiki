@@ -17,6 +17,14 @@
 ### Items
 [See All Items](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Items)
 
+- [Tools/Weapons](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Tools-and-Weapons)
+- [Spawn Eggs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Spawn-Eggs)
+- [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heard-of-The-Deep)
+- [Reinforced Echo Shard](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Reinforced-Echo-Shard)
+- [Warden Carapace](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Carapace)
+- [Soul Dust](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Dust)
+- [Sculk Transmitter](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Transmitter)
+
 ### Mobs
 [See All Mobs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Mobs)
 
@@ -29,3 +37,7 @@
 [See All Enchantments](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Enchantments)
 
 - [Sculk Smite](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Smite)
+
+### Misc.
+- [Otherside Portal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Otherside-Portal)
+- [Echo Tree](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Tree)
