@@ -31,7 +31,7 @@ The second biome is the **Echoing Forest**, this biome often generates in layers
 
 ![Echoing Forest](https://user-images.githubusercontent.com/67495659/186501670-39f45975-dd33-4451-aa00-c226e2d77b32.png)
 
-The third biome is called **Overcast Columns**. It is composed of multiple amber columns, which have a biome-exclusive [Crystallized Amber](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Crystallized-Amber) block in each of them. Overcast Columns also have multiple [Geysers](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Geyser) scattered throughout the terrain, which is composed of [Gloomslate]{https://github.com/KyaniteMods/DeeperAndDarker/wiki/Gloomslate) and [Gloom Sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Gloom-Sculk).
+The third biome is called **Overcast Columns**. It is composed of multiple amber columns, which have a biome-exclusive [Crystallized Amber](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Crystallized-Amber) block in each of them. Overcast Columns also have multiple [Geysers](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Geyser) scattered throughout the terrain, which is composed of [Gloomslate](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Gloomslate) and [Gloom Sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Gloom-Sculk).
 
 ![Overcast Columns](https://user-images.githubusercontent.com/89267077/199761164-d671757a-899b-4076-a9bb-5c68346b689f.png)
 
