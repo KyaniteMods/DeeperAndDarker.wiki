@@ -25,17 +25,20 @@ The Otherside has multiple [biomes](https://minecraft.fandom.com/wiki/Biome) jus
 
 The first biome is called **Otherside Deeplands**. The Deeplands are made up of mostly [Sculk](https://minecraft.fandom.com/wiki/Sculk?so=search) and [Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone).  Large groups of [Phantoms](https://minecraft.fandom.com/wiki/Phantom?so=search) can be seen flying around the caverns of this biome, along with hordes of [Sculk Snappers](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snappers).  [Sculk Jaws](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Jaws) and [Infested Sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Infested-Sculk) are very common in the Deeplands, making it more difficult to navigate.
 
-![image](https://user-images.githubusercontent.com/67495659/186498785-fd91a158-15df-461b-8e46-eb3684d8a6ad.png)
+![Otherside Deeplands](https://user-images.githubusercontent.com/67495659/186498785-fd91a158-15df-461b-8e46-eb3684d8a6ad.png)
 
 The second biome is the **Echoing Forest**, this biome often generates in layers consisting of [Sculk](https://minecraft.fandom.com/wiki/Sculk?so=search), [Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone), and [Echo Soil](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Soil).  Echo trees populate the biome making The Otherside more vibrant with their purple leaves and [Sculk Gleam](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Gleam).  The fog color in this biome is purple much like the leaves, and the only mobs that spawn here are [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered), which makes this biome a pleasant change from the many horrors of the Otherside Deeplands.
 
-![image](https://user-images.githubusercontent.com/67495659/186501670-39f45975-dd33-4451-aa00-c226e2d77b32.png)
+![Echoing Forest](https://user-images.githubusercontent.com/67495659/186501670-39f45975-dd33-4451-aa00-c226e2d77b32.png)
 
-The third biome is called **Overcast Columns**. It is composed of multiple amber columns, which have a biome-exclusive [Crystallized Amber](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Crystallized-Amber) block in each of them.
+The third biome is called **Overcast Columns**. It is composed of multiple amber columns, which have a biome-exclusive [Crystallized Amber](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Crystallized-Amber) block in each of them. Overcast Columns also have multiple [Geysers](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Geyser) scattered throughout the terrain, which is composed of [Gloomslate]{https://github.com/KyaniteMods/DeeperAndDarker/wiki/Gloomslate) and [Gloom Sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Gloom-Sculk).
+
+![Overcast Columns](https://user-images.githubusercontent.com/89267077/199761164-d671757a-899b-4076-a9bb-5c68346b689f.png)
+
 
 ## Generated Structures
 
-The Otherside only has 1 structure currently, but there will be more in the future.
+The Otherside currently only has one structure.
 
 This structure is the Ancient Temple, which generates in the Otherside Deeplands. The Ancient Temple consists of various [Deepslate](https://minecraft.fandom.com/wiki/Deepslate) and [Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone) blocks. The temple has 3 levels, an entrance level, top level, and bottom level. The bottom level is hidden and can be accessed by breaking through the 2x2 area of water in the center of the entrance level.  Each level generates with [Ancient Vases](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase) and [Chests](https://minecraft.fandom.com/wiki/Chest) full of [Enchanted Books](https://minecraft.fandom.com/wiki/Enchanted_Book), Diamond Gear, [Echo Shards](https://minecraft.fandom.com/wiki/Echo_Shard?so=search), and more valuable loot (Full loot tables available soon). The bottom level of the Ancient Temple is littered with [Sculk Stone Diamond Ore](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Diamond-Ore) and various other treasures.  There are 2 caged up cells on either side of the bottom level, inside these cells there are [Skeleton Skulls](https://minecraft.fandom.com/wiki/Head). In 1 of the cells there is a chest that contains [Cobwebs](https://minecraft.fandom.com/wiki/Cobweb) and the extremely rare [Sculk Transmitter](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Transmitter).
  
