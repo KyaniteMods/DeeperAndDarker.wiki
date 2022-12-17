@@ -16,11 +16,10 @@
 
 ### Items
 [See All Items](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Items)
-
+ 
 - [Armor](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Armor)
 - [Spawn Eggs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Spawn-Eggs)
 - [Tools/Weapons](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Tools-and-Weapons)
-
 - [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep)
 - [Reinforced Echo Shard](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Reinforced-Echo-Shard)
 - [Sculk Transmitter](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Transmitter)
