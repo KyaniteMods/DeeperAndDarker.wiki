@@ -20,7 +20,7 @@
 - [Armor](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Armor)
 - [Spawn Eggs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Spawn-Eggs)
 - [Tools/Weapons](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Tools-and-Weapons)
-- [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep)
+- [Heart of the Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-the-Deep)
 - [Reinforced Echo Shard](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Reinforced-Echo-Shard)
 - [Sculk Transmitter](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Transmitter)
 - [Soul Crystal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Crystal)
@@ -34,6 +34,7 @@
 - [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
 - [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
 - [Shriek Worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
+- [Stalker](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Stalker)
 
 ### Enchantments
 [See All Enchantments](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Enchantments)
