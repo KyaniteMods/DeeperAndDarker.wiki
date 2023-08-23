@@ -21,4 +21,4 @@ Soul dust can be used for crafting [soul elytra](https://github.com/KyaniteMods/
 
 *Result: [Potion of Sculk Affinity](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Affinity)*
 
-![Potion of Sculk Affinity brewing recipe](https://kyanitemods.dev/assets/wiki/sculk_affinity_potion_brewing_recipe.png)
+![Potion of Sculk Affinity brewing recipe](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/d0df5187-7652-4808-b4f0-a3914ae698c4)
