@@ -30,6 +30,7 @@
 ### Mobs
 [See All Mobs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Mobs)
 
+- [Sculk Centipede](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Centipede)
 - [Sculk Leech](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leech)
 - [Sculk Snapper](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
 - [Shattered](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
