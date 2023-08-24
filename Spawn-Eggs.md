@@ -1,6 +1,8 @@
-All spawn eggs added in Deeper And Darker.
+All spawn eggs added in Deeper and Darker.
 
-- [Sculk Leech Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leach-Spawn-Egg)
-- [Sculk Snapper Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper-Spawn-Egg)
-- [Shattered Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered-Spawn-Egg)
-- [Shriek Worm Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm-Spawn-Egg)
+- [Sculk Centipede Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk Centipede)
+- [Sculk Leech Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Leech)
+- [Sculk Snapper Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Snapper)
+- [Shattered Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shattered)
+- [Shriek Worm Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm)
+- [Stalker Spawn Egg](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Stalker)
