@@ -2,3 +2,7 @@ The ![Heart of the Deep](https://kyanitemods.dev/assets/wiki/heart_of_the_deep.p
 
 ## Obtaining
 Hearts of the deep can be obtained by killing the warden, with a 100% chance of being dropped.
+
+## Usage
+### Lighting up the Otherside portal
+By using the heart of the deep inside a reinforced deepslate frame, an Otherside portal will be created. This is similar to using flint and steel in an obsidian frame, which creates a Nether portal.
