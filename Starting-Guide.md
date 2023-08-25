@@ -14,8 +14,7 @@ You shouldn't go to [The Otherside](https://github.com/KyaniteMods/DeeperAndDark
 - [Golden apples](https://minecraft.fandom.com/wiki/Golden_Apple) ([enchanted](https://minecraft.fandom.com/wiki/Enchanted_Golden_Apple) if possible);
 - Building blocks.
 
-![image](https://user-images.githubusercontent.com/67495659/187011646-676f5c24-cffb-4326-9eae-6d415aae7d52.png)
-
+![image](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/98524d21-8227-4e2d-9719-8049bb17596c)
 
 Of course, the better loot you bring, the more risky it is, but if you don't bring good armor/weapons you don't have much of a chance to survive the monsters of [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside).
 
