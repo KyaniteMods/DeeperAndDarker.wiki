@@ -41,6 +41,7 @@
 [See All Enchantments](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Enchantments)
 
 - [Sculk Smite](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Smite)
+- [Catalysis](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Catalysis)
 
 ### Misc.
 - [Otherside Portal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Otherside-Portal)
