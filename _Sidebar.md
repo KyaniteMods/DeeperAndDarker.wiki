@@ -1,5 +1,5 @@
 ### Getting Started
-- [Home](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Home)
+- [Home](https://github.com/KyaniteMods/DeeperAndDarker/wiki)
 - [Starting Guide](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Starting-Guide)
 - [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside)
 
