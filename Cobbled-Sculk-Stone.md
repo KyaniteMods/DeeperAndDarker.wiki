@@ -1,0 +1,1 @@
+![Cobbled Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/499b4032-80e7-4d00-97b2-81485c9ca185) **Cobbled sculk stone** is a block obtained from mining [sculk stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone).
