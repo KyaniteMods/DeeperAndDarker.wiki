@@ -24,9 +24,9 @@ If you don't want to bring all of the listed items, you should at least bring a 
 
 A warden helmet is crucial in order to negate the [darkness effect](https://minecraft.fandom.com/wiki/Darkness) in [The Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside).  To obtain one you must first defeat the [warden](https://minecraft.fandom.com/wiki/Warden) to get a [warden carapace](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Carapace), which has a 75% chance of dropping. Upon killing the warden, it will also drop a [Heart of The Deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-The-Deep), which you will use later to light the [Otherside portal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Otherside-Portal). Alternatively, you can find carapaces by destroying [ancient vases](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vases) in [ancient cities](https://minecraft.fandom.com/wiki/Ancient_City). Once you've obtained a warden carapace, you need a [reinforced echo shard](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Reinforced-Echo-Shard).
 
-To craft a reinforced echo shard, place your warden carapace in the center of a [crafting table](https://minecraft.fandom.com/wiki/Crafting_Table) surrounded by 4 [echo shards](https://minecraft.fandom.com/wiki/Echo_Shard) with 4 [phantom membranes](https://minecraft.fandom.com/wiki/Phantom_Membrane) in the corners.
+To craft a reinforced echo shard, place an [echo shard](https://minecraft.fandom.com/wiki/Echo_Shard) in the center of a [crafting table](https://minecraft.fandom.com/wiki/Crafting_Table) surrounded by 4 warden carapaces with 4 [phantom membranes](https://minecraft.fandom.com/wiki/Phantom_Membrane) in the corners.
 
-![image](https://user-images.githubusercontent.com/67495659/187014119-6b2c25f4-1ca2-47e9-acc0-1ba0a913228c.png)
+![image](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/02d7bec9-5228-4ebd-be30-8b0883e43ce4)
 
 Finally, once you have a reinforced echo shard, put it in a [smithing table](https://minecraft.fandom.com/wiki/Smithing_Table) with a [netherite helmet](https://minecraft.fandom.com/wiki/Helmet) to get the warden helmet.
 
@@ -50,8 +50,8 @@ After the frame is cleared, you can right click it with the [heart of the deep](
 
 ![image](https://user-images.githubusercontent.com/67495659/187015178-e7454ab3-da8f-45a5-9a4b-90e8b9eca31f.png)
 
-# In The Otherside
+# In the Otherside
 
-Before you do anything in The Otherside, it is recommended that you save the coordinates of your portal.  If you lose it, the only way to get back home is dying.
+Before you do anything in the Otherside, it is recommended that you save the coordinates of your portal.  If you lose it, the only way to get back home is dying.
 
 ![image](https://user-images.githubusercontent.com/67495659/187015870-790f6616-3ea0-467d-aece-fccdc1779e92.png)
