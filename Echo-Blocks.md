@@ -1,4 +1,4 @@
-List of all Echo blocks added in Deeper And Darker.
+List of all echo blocks added in Deeper And Darker.
 
 * [Echo Button](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Button)
 * [Echo Door](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Door)
