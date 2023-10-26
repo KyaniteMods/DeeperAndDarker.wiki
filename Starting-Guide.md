@@ -6,7 +6,7 @@ Deeper and Darker can be confusing at first, which is why we have written this g
 You should not go to the [Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside) unprepared. Some recommended items to bring with you are listed below:
 
 - Full [netherite](https://minecraft.wiki/w/Netherite) armor;
-- [Enchanted](https://minecraft.wiki/w/Enchanting) [diamond](https://minecraft.wiki/w/Diamond), [netherite](https://minecraft.wiki/w/Netherite) weapons/tools;
+- [Enchanted](https://minecraft.wiki/w/Enchanting) [diamond](https://minecraft.wiki/w/Diamond), [netherite](https://minecraft.wiki/w/Netherite) or [warden](https://github.com/KyaniteMods/DeeperAndDarker/Warden-(material)) weapons/tools;
 - One or more [ender chests](https://minecraft.wiki/w/Ender_Chest);
 - Healing [potions](https://minecraft.wiki/w/Potion);
 - Lots of [food](https://minecraft.wiki/w/Food);
