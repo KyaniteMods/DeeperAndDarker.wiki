@@ -5,32 +5,32 @@ Deeper and Darker can be confusing at first, which is why we have written this g
 
 You should not go to the [Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/The-Otherside) unprepared. Some recommended items to bring with you are listed below:
 
-- Full [netherite](https://minecraft.wiki/w/Netherite) armor;
-- [Enchanted](https://minecraft.wiki/w/Enchanting) [diamond](https://minecraft.wiki/w/Diamond), [netherite](https://minecraft.wiki/w/Netherite) or [warden](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-(material)) weapons/tools;
-- One or more [ender chests](https://minecraft.wiki/w/Ender_Chest);
-- Healing [potions](https://minecraft.wiki/w/Potion);
-- Lots of [food](https://minecraft.wiki/w/Food);
-- [Golden apples](https://minecraft.wiki/w/Golden_Apple) ([enchanted](https://minecraft.wiki/w/Enchanted_Golden_Apple) if possible);
-- Building blocks.
+- Full netherite armor
+- Enchanted diamond, netherite or [warden](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-(material)) weapons/tools
+- One or more ender chests
+- Healing potions
+- Lots of food
+- Golden apples (enchanted if possible);
+- Building blocks
 
 ![The inventory of an equipped player.](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/28fbbd8f-ad35-4f6a-9f3b-07e584853b28)
 
 Of course, the better loot you bring, the more risky it is, but if you do not bring good armor and weapons, you do not have much of a chance to survive the monsters of the Otherside.
 
-If you do not want to bring all of the listed items, you should at least bring an [ender chest](https://minecraft.wiki/w/Ender_Chest) to safely store items in order to not lose them upon death and food to avoid starvation.
+If you do not want to bring all of the listed items, you should at least bring an ender chest to safely store items in order to not lose them upon death and food to avoid starvation.
 
 # Entering the Otherside
 ## Finding the portal
 
-The [portal to the Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Otherside-Portal) is located in the center of [ancient cities](https://minecraft.wiki/w/Ancient_City).
+The [portal to the Otherside](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Otherside-Portal) is located in the center of ancient cities.
 
 ![An ancient city, with focus on the Otherside portal.](https://user-images.githubusercontent.com/67495659/187014489-069d1344-4eb0-4a99-8cf3-f8db2ebc9e1b.png)
 
 ## Lighting the portal
 
-To light the Otherside portal, you will need a [heart of the deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-the-Deep), which can be obtained from killing the [warden](https://minecraft.wiki/w/Warden).
+To light the Otherside portal, you will need a [heart of the deep](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Heart-of-the-Deep), which can be obtained from killing the Warden.
 
-Before lighting the portal, you must first remove all [sculk veins](https://minecraft.wiki/w/Sculk_Vein) from the inner frame.
+Before lighting the portal, you must first remove all sculk veins from the inner frame.
 
 ![The player aiming at a sculk vein.](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/f79fca8c-81fc-48f1-b66a-52f537f9b99a)
 
