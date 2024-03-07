@@ -1,6 +1,6 @@
-All armor added in Deeper And Darker.
+All armor added in Deeper and Darker.
 
-- [Warden Helmet](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Helmet)
-- [Warden Chestplate](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Chestplate)
-- [Warden Leggings](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Leggings)
-- [Warden Boots](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Boots)
+- ![Warden Helmet](https://github.com/KyaniteMods/DeeperAndDarker/blob/forge-1.20/src/main/resources/assets/deeperdarker/textures/item/warden_helmet.png) [Warden Helmet](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Helmet)
+- ![Warden Chestplate](https://github.com/KyaniteMods/DeeperAndDarker/blob/forge-1.20/src/main/resources/assets/deeperdarker/textures/item/warden_chestplate.png) [Warden Chestplate](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Chestplate)
+- ![Warden Leggings](https://github.com/KyaniteMods/DeeperAndDarker/blob/forge-1.20/src/main/resources/assets/deeperdarker/textures/item/warden_leggings.png) [Warden Leggings](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Leggings)
+- ![Warden Boots](https://github.com/KyaniteMods/DeeperAndDarker/blob/forge-1.20/src/main/resources/assets/deeperdarker/textures/item/warden_boots.png) [Warden Boots](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Boots)
