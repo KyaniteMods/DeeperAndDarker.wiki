@@ -15,7 +15,7 @@ You should not go to the [Otherside](https://github.com/KyaniteMods/DeeperAndDar
 
 ![The inventory of an equipped player.](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/28fbbd8f-ad35-4f6a-9f3b-07e584853b28)
 
-Of course, the better loot you bring, the more riskier it is to die. However, equipping strong armor and holding weapons will give you much more of a chance to survive the monsters of the Otherside. If you do not want to bring all of the listed items, you are recommended to bring an ender chest to safely store items in case of emergencies.
+Of course, the better loot you bring, the riskier it is to die. However, equipping strong armor and holding weapons will give you much more of a chance to survive the monsters of the Otherside. If you do not want to bring all of the listed items, you are recommended to bring an ender chest to safely store items in case of emergencies.
 
 ## Finding the portal
 
