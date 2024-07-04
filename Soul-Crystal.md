@@ -12,3 +12,5 @@ Stalkers drop 1–2 soul crystals when killed.
 
 ![Soul Elytra crafting recipe](https://github.com/KyaniteMods/DeeperAndDarker/assets/89267077/b9eb15da-e19f-416d-8fa3-dbb1996d9a2f)
 
+### Repair ingredient
+Soul elytra are repaired with soul crystals.
