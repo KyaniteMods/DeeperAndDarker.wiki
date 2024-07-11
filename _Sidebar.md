@@ -25,6 +25,7 @@
 - [Sculk Transmitter](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Transmitter)
 - [Soul Crystal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Crystal)
 - [Soul Dust](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Dust)
+- [Sculk Bone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Bone)
 - [Warden Carapace](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Carapace)
 - [Soul Elytra](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Elytra)
 
