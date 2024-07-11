@@ -26,6 +26,7 @@
 - [Soul Crystal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Crystal)
 - [Soul Dust](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Dust)
 - [Warden Carapace](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Carapace)
+- [Soul Elytra](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Elytra)
 
 ### Mobs
 [See All Mobs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Mobs)
