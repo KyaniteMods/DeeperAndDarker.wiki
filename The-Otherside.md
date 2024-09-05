@@ -15,7 +15,7 @@ The Otherside has no daylight cycle or weather. The only natural source of light
 Beds explode and cause fires when a player attempts to sleep in one.
 
 ## Environment
-The Otherside features cavernous terrain with shallow [water](https://minecraft.fandom.com/wiki/Water?so=search) at the lowest depths of the dimension.  A harsh green fog limits visibility, and large pillars made of [sculk stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone) are scattered across the landscape. [Sculk jaws](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Jaws) and [infested sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Infested-Sculk) generate in the ground. The cave ceiling has vines hanging from it and clusters of sculk gleam lighting up the area.
+The Otherside features cavernous terrain with shallow water at the lowest depths of the dimension.  A harsh green fog limits visibility, and large pillars made of [sculk stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone) are scattered across the landscape. [Sculk jaws](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Jaws) and [infested sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Infested-Sculk) generate in the ground. The cave ceiling has vines hanging from it and clusters of sculk gleam lighting up the area.
 
 ### Biomes
 The Otherside has multiple biomes.
