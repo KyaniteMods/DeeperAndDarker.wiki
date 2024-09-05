@@ -6,8 +6,8 @@
 ### Blocks
 [See All Blocks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Blocks)
 
-- [Sculk Stone Blocks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone-Blocks)
-- [Echo Blocks](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Blocks)
+- [Sculk Stone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Stone)
+- [Wood](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Wood)
 - [Ancient Vase](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Ancient-Vase)
 - [Infested Sculk](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Infested-Sculk)
 - [Sculk Jaw](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Jaw)
