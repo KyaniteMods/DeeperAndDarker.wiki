@@ -28,6 +28,7 @@
 - [Sculk Bone](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sculk-Bone)
 - [Warden Carapace](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-Carapace)
 - [Soul Elytra](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Soul-Elytra)
+- [Sonorous Staff](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Sonorous-Staff)
 
 ### Mobs
 [See All Mobs](https://github.com/KyaniteMods/DeeperAndDarker/wiki/All-Mobs)
