@@ -1,0 +1,1 @@
+The **sonorous staff** is a weapon which can create a sonic boom by using it (holding the right mouse button).
