@@ -1,7 +1,7 @@
 ![](https://github.com/user-attachments/assets/68c1449b-0863-4c2b-a32c-83b24114888e) **Infested sculk** is a block found in [deeplands](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Deeplands). It looks exactly like sculk and spawns a [shriek worm](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm) when stepped on.
 
 ## Obtaining
-Infested sculk cannot be obtained in Survival, even with Silk Touch.
+Infested sculk cannot be obtained in Survival, even with Silk Touch. It can be mined with any tool, but the hoe is the quickest. When mined with Silk Touch, it drops regular sculk.
 
 ### Natural generation
 Infested sculk generates in the Deeplands randomly.
