@@ -10,7 +10,7 @@ Infested sculk generates in the Deeplands randomly.
 Infested sculk can be used to summon [shriek worms](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Shriek-Worm).
 
 ### Summoning shriek worms
-Shriek worms are summoned when a player steps on the infested sculk. The block then turns into normal sculk.
+Shriek worms are summoned when a player steps on the infested sculk, turning the block into normal sculk in the process.
 
 ## Tips
 * It may not be desirable to summon a shriek worm, as the mob does not have any drops other than experience.
