@@ -50,3 +50,4 @@
 - [Otherside Portal](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Otherside-Portal)
 - [Echo Tree](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Echo-Tree)
 - [Warden (material)](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Warden-(material))
+- [Technical details](https://github.com/KyaniteMods/DeeperAndDarker/wiki/Technical-details)
